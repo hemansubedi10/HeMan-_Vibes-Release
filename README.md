@@ -28,6 +28,7 @@ Click your platform below to download the latest version directly:
 | Device | 1-Click Download | Notes |
 | --- | --- | --- |
 | **Android** | [**Download APK**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-arm64-v8a.apk) | Android 8.0 (API 26) and newer |
+| **iOS** | [**Download IPA**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.ipa) | iOS 15+ (sideload / AltStore) |
 | **Windows** | [**Download Windows**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-Setup.msi) | Windows 10 / 11 (64-bit) |
 | **macOS** | [**Download macOS**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.dmg) | Apple Silicon & Intel |
 | **Linux** | [**Download Linux**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.deb) | 64-bit (`.deb`) |
