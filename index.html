@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HeMan Vibes — Your Music. Your Mood. Your Way.</title>
+  <style>
+    :root {
+      --bg: #08080c;
+      --card: #12121a;
+      --border: rgba(255, 255, 255, 0.08);
+      --emerald: #10b981;
+      --cyan: #06b6d4;
+      --purple: #8b5cf6;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #17122b 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 40px 20px 80px; text-align: center; }
+    .mascot-stage {
+      perspective: 1100px;
+      margin: 0 auto 32px;
+      max-width: 820px;
+    }
+    .mascot-card {
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 25px 60px rgba(16, 185, 129, 0.15), 0 15px 40px rgba(139, 92, 246, 0.18);
+      transform-style: preserve-3d;
+      transition: transform 0.12s ease-out;
+      will-change: transform;
+    }
+    .mascot-card img { width: 100%; display: block; }
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 800;
+      background: linear-gradient(90deg, var(--emerald), var(--cyan), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+    .tagline { color: var(--muted); font-size: 1.15rem; min-height: 1.8em; margin-bottom: 24px; }
+    .downloads {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 36px 0 56px;
+    }
+    .btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 16px 18px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      color: var(--text);
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      border-color: var(--emerald);
+      box-shadow: 0 10px 28px rgba(16, 185, 129, 0.15);
+    }
+    .btn strong { font-size: 1rem; margin-bottom: 4px; }
+    .btn span { font-size: 0.82rem; color: var(--muted); text-align: left; }
+    .preview {
+      margin-top: 24px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--card);
+      padding: 16px;
+    }
+    .preview img { width: 100%; border-radius: 12px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="mascot-stage" id="stage">
+      <div class="mascot-card" id="mascot">
+        <img src="docs/assets/heman-vibes-3d-hero.jpg" alt="HeMan Vibes 3D Mascot" />
+      </div>
+    </div>
+
+    <h1>HeMan Vibes</h1>
+    <p class="tagline" id="typing">Your music. Your mood. Your way.</p>
+
+    <div class="downloads">
+      <a class="btn" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-arm64-v8a.apk">
+        <strong>Android (64-bit)</strong>
+        <span>Recommended for modern phones</span>
+      </a>
+      <a class="btn" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-universal.apk">
+        <strong>Android (Universal)</strong>
+        <span>Works on any Android device</span>
+      </a>
+      <a class="btn" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-Setup.msi">
+        <strong>Windows PC (Installer)</strong>
+        <span>Windows 10 / 11 (.msi)</span>
+      </a>
+      <a class="btn" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-Windows-Portable.zip">
+        <strong>Windows PC (Portable)</strong>
+        <span>Unzip &amp; run .exe directly</span>
+      </a>
+      <a class="btn" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.dmg">
+        <strong>macOS</strong>
+        <span>Apple Silicon &amp; Intel (.dmg)</span>
+      </a>
+      <a class="btn" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.deb">
+        <strong>Linux</strong>
+        <span>Ubuntu / Debian (.deb)</span>
+      </a>
+    </div>
+
+    <div class="preview">
+      <img src="docs/assets/app-preview.svg" alt="HeMan Vibes App Preview" />
+    </div>
+  </div>
+
+  <script>
+    const mascot = document.getElementById("mascot");
+    document.addEventListener("mousemove", (e) => {
+      const x = (e.clientX / window.innerWidth - 0.5) * 18;
+      const y = (e.clientY / window.innerHeight - 0.5) * -18;
+      mascot.style.transform = `rotateY(${x}deg) rotateX(${y}deg) scale(1.015)`;
+    });
+    document.addEventListener("mouseleave", () => {
+      mascot.style.transform = "rotateY(0deg) rotateX(0deg) scale(1)";
+    });
+  </script>
+</body>
+</html>
