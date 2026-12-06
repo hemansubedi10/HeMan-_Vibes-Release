@@ -23,15 +23,16 @@
 
 ## 1-Click Downloads
 
-Click your platform below to download the latest version directly:
+Choose your device below to download the right installer:
 
-| Device | 1-Click Download | Notes |
+| Device | 1-Click Download | Which one to pick |
 | --- | --- | --- |
-| **Android** | [**Download APK**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-arm64-v8a.apk) | Android 8.0 (API 26) and newer |
-| **iOS** | [**Download IPA**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.ipa) | iOS 15+ (sideload / AltStore) |
-| **Windows** | [**Download Windows**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-Setup.msi) | Windows 10 / 11 (64-bit) |
-| **macOS** | [**Download macOS**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.dmg) | Apple Silicon & Intel |
-| **Linux** | [**Download Linux**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.deb) | 64-bit (`.deb`) |
+| **Android (64-bit)** | [**Download HeMan-Vibes-arm64-v8a.apk**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-arm64-v8a.apk) | **Recommended** for almost all modern Android phones (Android 8.0+) |
+| **Android (Universal)** | [**Download HeMan-Vibes-universal.apk**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-universal.apk) | Works on any Android phone or tablet (larger file) |
+| **iOS** | [**Download HeMan-Vibes.ipa**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.ipa) | iPhone / iPad (iOS 15+, sideload / AltStore) |
+| **Windows PC** | [**Download HeMan-Vibes-Setup.msi**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-Setup.msi) | Windows 10 & Windows 11 (64-bit installer) |
+| **macOS** | [**Download HeMan-Vibes.dmg**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.dmg) | Mac (Apple Silicon & Intel) |
+| **Linux** | [**Download HeMan-Vibes.deb**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.deb) | Ubuntu / Debian (64-bit) |
 
 ---
 
