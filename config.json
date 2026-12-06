@@ -1,0 +1,12 @@
+{
+  "latestVersion": "1.0.0",
+  "forceUpdate": false,
+  "updateUrl": "https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest",
+  "announcement": {
+    "enabled": false,
+    "id": "welcome-1",
+    "title": "Welcome to HeMan Vibes",
+    "message": "Enjoy smooth streaming with Liquid Glass and your custom equalizer.",
+    "showLoginPrompt": false
+  }
+}
