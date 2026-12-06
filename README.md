@@ -1,13 +1,21 @@
 <div align="center">
 
+<img src="docs/assets/heman-vibes-3d-hero.jpg" width="100%" alt="HeMan Vibes 3D Mascot Banner">
+
 # HeMan Vibes
 
-### Your music. Your mood. Your way.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=520&lines=Your+music.+Your+mood.+Your+way.;Smooth+like+Apple+Music+%26+Spotify.;Built+for+Android%2C+Windows%2C+macOS+%26+Linux." alt="Animated Typing Text" />
+</a>
+
+<br>
 
 <img src="docs/assets/now-playing-equalizer.svg" width="180" height="36" alt="HeMan Vibes Equalizer">
 
+<br><br>
+
 [![Latest Release](https://img.shields.io/github/v/release/hemansubedi10/HeMan-_Vibes-Release?style=for-the-badge&color=10B981&label=Download)](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Windows%20%7C%20macOS%20%7C%20Linux-6C63FF?style=for-the-badge)](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Windows%20%7C%20macOS%20%7C%20Linux-6C63FF?style=for-the-badge)](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases)
 
 </div>
 
