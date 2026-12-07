@@ -1,11 +1,5 @@
 <div align="center">
 
-<img src="docs/assets/heman-vibes-animated-hero.svg" width="100%" alt="HeMan Vibes Animated Neon Hero">
-
-<br>
-
-<img src="docs/assets/heman-vibes-3d-hero.jpg" width="100%" alt="HeMan Vibes 3D Mascot Banner">
-
 # HeMan Vibes
 
 <a href="https://git.io/typing-svg">
