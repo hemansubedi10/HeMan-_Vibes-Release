@@ -35,11 +35,11 @@ Choose your device below to download the right installer:
 | --- | --- | --- |
 | **Android (64-bit)** | [**Download HeMan-Vibes-arm64-v8a.apk**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-arm64-v8a.apk) | **Recommended** for almost all modern Android phones (Android 8.0+) |
 | **Android (Universal)** | [**Download HeMan-Vibes-universal.apk**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-universal.apk) | Works on any Android phone or tablet (larger file) |
-| **iOS** | [**Download HeMan-Vibes.ipa**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.ipa) | iPhone / iPad (iOS 15+, sideload / AltStore) |
 | **Windows PC (Installer)** | [**Download HeMan-Vibes-Setup.msi**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-Setup.msi) | Windows 10 & Windows 11 (64-bit installer) |
 | **Windows PC (Portable `.exe`)** | [**Download HeMan-Vibes-Windows-Portable.zip**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-Windows-Portable.zip) | Unzip and double-click the `.exe` (no install needed) |
-| **macOS** | [**Download HeMan-Vibes.dmg**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.dmg) | Mac (Apple Silicon & Intel) |
-| **Linux** | [**Download HeMan-Vibes.deb**](https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.deb) | Ubuntu / Debian (64-bit) |
+| **iOS** | *Coming Soon* | iPhone / iPad (requires macOS/Xcode build) |
+| **macOS** | *Coming Soon* | Mac (requires macOS build) |
+| **Linux** | *Coming Soon* | Ubuntu / Debian (requires Linux build) |
 
 ---
 
