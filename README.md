@@ -19,7 +19,7 @@
   <sub>Get the Android APK and Desktop builds (Windows / macOS / Linux) from <a href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases">Releases</a>.</sub>
   <br><br>
 
-  <img src="docs/assets/heman-vibes-real-showcase.png" width="800" alt="HeMan Vibes Real Screenshots — Windows PC & Android">
+  <img src="docs/assets/heman-vibes-banner.jpg" width="800" alt="HeMan Vibes — Desktop & Android Showcase">
 </div>
 
 ## 1-Click Downloads
