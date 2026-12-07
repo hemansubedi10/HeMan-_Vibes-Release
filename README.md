@@ -25,10 +25,10 @@
 
 ---
 
-## App Preview
+## App Preview (Real Screenshots — PC & Android)
 
 <div align="center">
-<img src="docs/assets/app-preview.svg" width="100%" alt="HeMan Vibes App Preview — Home, Now Playing, and Library">
+<img src="docs/assets/heman-vibes-real-showcase.png" width="100%" alt="HeMan Vibes Real Screenshots — Windows PC & Android">
 </div>
 
 ---
