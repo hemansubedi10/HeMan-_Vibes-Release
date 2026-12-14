@@ -1,12 +1,12 @@
 {
-  "latestVersion": "1.0.0",
+  "latestVersion": "2.7.0",
   "forceUpdate": false,
   "updateUrl": "https://hemansubedi10.github.io/HeMan-_Vibes-Release/download.html",
   "announcement": {
-    "enabled": false,
-    "id": "welcome-1",
-    "title": "Welcome to HeMan Vibes",
-    "message": "Enjoy smooth streaming with Liquid Glass and your custom equalizer.",
+    "enabled": true,
+    "id": "windows-installer-2.7.0",
+    "title": "HeMan Vibes Windows installer fixed",
+    "message": "New proper Windows installer: installs like a real app, appears in Start Menu and Windows Search, no more OpenJDK name. Download the new Setup from the download page.",
     "showLoginPrompt": false
   }
 }
