@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07060d">
+<link rel="icon" href="data:,">
+<title>Download HeMan Vibes, Aura Rust &amp; Aura Rust Pro — Heman Universe</title>
+<meta name="description" content="Download HeMan Vibes free for Android, Windows, Mac and Linux, get Aura Rust free for Windows, and follow Aura Rust Pro — the premium edition coming soon. One page, the right download for your device.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Download HeMan Vibes, Aura Rust &amp; Aura Rust Pro — Heman Universe">
+<meta property="og:description" content="Three apps, one universe. HeMan Vibes free on every device, Aura Rust free for Windows, Aura Rust Pro coming soon.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Download HeMan Vibes, Aura Rust &amp; Aura Rust Pro — Heman Universe">
+<meta name="twitter:description" content="Three apps, one universe. One tap gets the right download for your device.">
+<link rel="preload" as="image" href="https://raw.githubusercontent.com/hemansubedi10/HeMan-_Vibes-Release/main/docs/assets/1_hero_banner_16x9.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#07060d; --bg2:#0d0a1a; --ink:#f6f3ff; --muted:#b8b1cc; --faint:#8d86a6;
+    --glass:rgba(255,255,255,.055); --glass2:rgba(255,255,255,.09);
+    --line:rgba(255,255,255,.13); --line2:rgba(255,255,255,.2);
+    --orange:#ff7a18; --pink:#ff2e88; --purple:#8b3dff;
+    --grad:linear-gradient(92deg,var(--orange),var(--pink) 52%,var(--purple));
+    --radius:24px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Sora",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:inherit}
+  button,summary{min-height:2.25rem}
+  :focus-visible{outline:2px solid var(--pink); outline-offset:3px; border-radius:8px}
+
+  /* ambient background: two static gradient glows, no canvas, no per-frame work */
+  .glow{position:fixed; inset:0; z-index:-1; overflow:hidden; background:
+    radial-gradient(1100px 620px at 85% -10%, rgba(139,61,255,.28), transparent 60%),
+    radial-gradient(900px 560px at -10% 22%, rgba(255,46,136,.18), transparent 60%),
+    radial-gradient(800px 600px at 50% 115%, rgba(255,122,24,.13), transparent 60%),
+    linear-gradient(180deg,var(--bg2),var(--bg) 42%);}
+  .glow::after{content:""; position:absolute; inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.16) 1px, transparent 1.4px);
+    background-size:34px 34px; opacity:.16;
+    -webkit-mask-image:linear-gradient(180deg,#000,transparent 55%);
+            mask-image:linear-gradient(180deg,#000,transparent 55%);}
+
+  .wrap{width:min(1140px,100% - 40px); margin-inline:auto}
+  @media (max-width:560px){.wrap{width:calc(100% - 32px)}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:56px 0 30px; display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:center}
+  .pill{display:inline-flex; align-items:center; gap:8px; padding:7px 14px; border:1px solid var(--line);
+    border-radius:999px; background:var(--glass); font-size:.82rem; font-weight:600; color:var(--muted)}
+  .pill .dot{width:8px;height:8px;border-radius:50%;background:var(--grad)}
+  h1{font-size:clamp(2.35rem,5.6vw,4.1rem); line-height:1.04; letter-spacing:-.02em; margin:20px 0 16px; font-weight:800}
+  h1 .grad{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .lede{font-size:1.08rem; color:var(--muted); max-width:34rem; margin:0}
+  .lede strong{color:var(--ink); font-weight:700}
+
+  /* detector card — the core of the page */
+  .detector{margin-top:30px; padding:22px; border-radius:var(--radius);
+    background:var(--glass); border:1px solid var(--line);
+    backdrop-filter:blur(14px) saturate(1.4); -webkit-backdrop-filter:blur(14px) saturate(1.4);
+    box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.14)}
+  .detected{display:flex; align-items:center; gap:10px; font-size:.9rem; color:var(--muted); margin-bottom:14px}
+  .detected svg{flex:none}
+  .detected b{color:var(--ink)}
+  .big-btn{display:flex; align-items:center; justify-content:center; gap:12px; width:100%;
+    min-height:60px; padding:16px 22px; border-radius:18px; text-decoration:none;
+    background:var(--grad); color:#fff; font-size:1.12rem; font-weight:800; letter-spacing:-.01em;
+    box-shadow:0 14px 36px rgba(255,46,136,.35), inset 0 1px 0 rgba(255,255,255,.35);
+    transition:transform .18s ease, box-shadow .18s ease}
+  .big-btn:hover{transform:translateY(-2px); box-shadow:0 20px 44px rgba(255,46,136,.45), inset 0 1px 0 rgba(255,255,255,.35)}
+  .big-btn:active{transform:translateY(0)}
+  .big-btn.is-disabled{background:rgba(255,255,255,.1); color:var(--muted); box-shadow:none; cursor:default}
+  .big-btn.is-disabled:hover{transform:none}
+  .btn-sub{margin:12px 2px 0; font-size:.88rem; color:var(--faint); text-align:center}
+  .free-note{display:flex; justify-content:center; gap:18px; flex-wrap:wrap; margin-top:14px;
+    font-size:.84rem; color:var(--muted)}
+  .free-note span{display:inline-flex; align-items:center; gap:6px}
+
+  details.other{margin-top:18px; border-top:1px solid var(--line); padding-top:6px}
+  details.other summary{cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between;
+    padding:12px 2px; font-weight:700; font-size:.96rem}
+  details.other summary::-webkit-details-marker{display:none}
+  details.other summary .chev{transition:transform .2s ease}
+  details.other[open] summary .chev{transform:rotate(180deg)}
+  .format-list{display:grid; gap:8px; padding:4px 0 8px}
+  .format{display:flex; align-items:center; gap:14px; padding:13px 15px; border-radius:15px;
+    background:rgba(255,255,255,.04); border:1px solid transparent; text-decoration:none;
+    transition:background .15s ease, border-color .15s ease}
+  .format:hover{background:var(--glass2); border-color:var(--line)}
+  .format .os{flex:none; width:86px; font-weight:700; font-size:.92rem}
+  .format .what{flex:1; min-width:0; color:var(--muted); font-size:.9rem}
+  .format .what b{color:var(--ink); font-weight:600}
+  .format .file{flex:none; font-size:.78rem; font-weight:700; letter-spacing:.04em; padding:4px 10px;
+    border-radius:999px; border:1px solid var(--line2); color:var(--muted)}
+  .format.recommended{border-color:rgba(255,46,136,.55); background:rgba(255,46,136,.08)}
+  .format .rec{display:none; flex:none; font-size:.72rem; font-weight:800; letter-spacing:.05em;
+    padding:4px 9px; border-radius:999px; background:var(--grad); color:#fff}
+  .format.recommended .rec{display:inline-block}
+  .format.is-soon{opacity:.75; cursor:default}
+  .format.is-soon:hover{background:rgba(255,255,255,.04); border-color:transparent}
+  @media (max-width:480px){
+    .format{flex-wrap:wrap; gap:8px 12px}
+    .format .os{width:auto}
+    .format .what{flex-basis:100%; order:3}
+  }
+
+  /* ---------- hero visual (real screenshots) ---------- */
+  .stage{position:relative}
+  .island{position:absolute; right:0; top:6px; z-index:2; width:min(330px,78%); padding:16px 20px; border-radius:26px;
+    background:rgba(16,12,30,.82); border:1px solid var(--line2);
+    backdrop-filter:blur(16px) saturate(1.5); -webkit-backdrop-filter:blur(16px) saturate(1.5);
+    box-shadow:0 30px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.16);
+    animation:float 6s ease-in-out infinite alternate}
+  @keyframes float{from{transform:translateY(0)}to{transform:translateY(10px)}}
+  .island .row{display:flex; align-items:center; gap:12px}
+  .island .thumb{width:42px;height:42px;border-radius:12px;background:var(--grad);flex:none;display:grid;place-items:center;color:#fff}
+  .island .t{font-weight:700; font-size:.95rem; line-height:1.3}
+  .island .s{color:var(--muted); font-size:.8rem}
+  .island .lyric{margin-top:12px; padding-top:12px; border-top:1px solid var(--line);
+    font-size:.92rem; font-weight:600}
+  .island .lyric span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .pro-chip{position:absolute; right:4%; bottom:26px; z-index:2; display:flex; align-items:center; gap:12px;
+    padding:15px 19px; border-radius:20px; background:rgba(16,12,30,.85); border:1px solid rgba(255,170,60,.45);
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    box-shadow:0 26px 54px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.15);
+    animation:float 7s ease-in-out infinite alternate-reverse}
+  .pro-chip .crown{color:#ffb03a; flex:none}
+  .pro-chip .t{font-weight:800; font-size:.98rem; line-height:1.3}
+  .pro-chip .s{color:var(--muted); font-size:.8rem}
+  @media (max-width:920px){
+    .hero{grid-template-columns:1fr; gap:8px; padding-top:26px}
+    .stage{margin-top:18px}
+  }
+  @media (max-width:430px){
+    .pro-chip{padding:12px 15px}
+  }
+
+
+  /* ---------- top nav with real logo ---------- */
+  .topnav{display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:20px 0 2px}
+  .topnav .brand{display:flex; align-items:center; gap:11px; margin-right:auto;
+    font-weight:800; letter-spacing:-.01em; text-decoration:none; font-size:1.02rem}
+  .topnav .brand img{width:40px; height:40px; border-radius:12px; display:block;
+    box-shadow:0 8px 22px rgba(255,46,136,.4)}
+  .topnav .brand span{color:var(--muted); font-weight:600; font-size:.88rem}
+  .topnav .links{display:flex; gap:6px; flex-wrap:wrap}
+  .topnav .links a{display:inline-flex; align-items:center; min-height:38px; padding:7px 15px;
+    border-radius:999px; border:1px solid var(--line); background:var(--glass);
+    text-decoration:none; font-size:.88rem; font-weight:600; color:var(--muted);
+    transition:background .15s ease, color .15s ease, border-color .15s ease}
+  .topnav .links a:hover{background:var(--glass2); color:var(--ink); border-color:var(--line2)}
+  @media (max-width:560px){.topnav .brand span{display:none}}
+
+  /* ---------- real screenshots ---------- */
+  .hero{padding-top:32px}
+  .stage{display:grid; gap:16px; align-content:start}
+  .hero-shot{margin:0; border-radius:28px; overflow:hidden; border:1px solid var(--line2);
+    background:rgba(16,12,30,.88); box-shadow:0 34px 72px rgba(0,0,0,.52)}
+  .hero-shot img{display:block; width:100%; height:auto}
+  .hero-shot figcaption{padding:13px 18px 15px; color:var(--muted); font-size:.88rem}
+  .hero-shot figcaption b{color:var(--ink)}
+  .stage-cards{display:grid; grid-template-columns:1.25fr .85fr; gap:16px}
+  .stage .island,.stage .pro-chip{position:static; width:auto; animation:none}
+  @media (max-width:560px){.stage-cards{grid-template-columns:1fr}}
+  .app .icon{overflow:hidden}
+  .app .icon img{width:100%; height:100%; object-fit:cover; display:block}
+  .app-shot{margin:18px 0 2px; border-radius:18px; overflow:hidden; border:1px solid var(--line)}
+  .app-shot img{display:block; width:100%; height:auto}
+  .gallery-shot{margin:0; border-radius:var(--radius); overflow:hidden; border:1px solid var(--line);
+    background:rgba(16,12,30,.88); box-shadow:0 28px 64px rgba(0,0,0,.48)}
+  .gallery-shot img{display:block; width:100%; height:auto}
+  .gallery-shot figcaption{padding:16px 20px; color:var(--muted); font-size:.93rem;
+    display:flex; justify-content:space-between; gap:8px 22px; flex-wrap:wrap}
+  .gallery-shot figcaption b{color:var(--ink)}
+
+  /* ---------- sections ---------- */
+  section{padding:52px 0 8px}
+  h2{font-size:clamp(1.7rem,3.6vw,2.4rem); letter-spacing:-.02em; margin:0 0 10px; font-weight:800}
+  .section-lede{color:var(--muted); max-width:38rem; margin:0 0 30px}
+  .apps{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  @media (max-width:920px){.apps{grid-template-columns:1fr}}
+  .app{display:flex; flex-direction:column; padding:26px; border-radius:var(--radius);
+    background:var(--glass); border:1px solid var(--line);
+    backdrop-filter:blur(12px) saturate(1.35); -webkit-backdrop-filter:blur(12px) saturate(1.35);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+  .app .icon{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;color:#fff;margin-bottom:18px}
+  .app.vibes .icon{background:var(--grad); box-shadow:0 14px 30px rgba(255,46,136,.4)}
+  .app.aura .icon{background:linear-gradient(140deg,#3b2a7a,#191030); border:1px solid var(--line2)}
+  .app.pro .icon{background:linear-gradient(140deg,#4a2c07,#1c1206); border:1px solid rgba(255,176,58,.5); color:#ffb03a}
+  .app h3{margin:0; font-size:1.32rem; letter-spacing:-.01em}
+  .badge{display:inline-block; vertical-align:3px; margin-left:9px; padding:3px 11px; border-radius:999px;
+    font-size:.72rem; font-weight:800; letter-spacing:.06em}
+  .badge.free{background:rgba(0,229,153,.16); color:#2fe8a8; border:1px solid rgba(0,229,153,.45)}
+  .badge.paid{background:rgba(255,176,58,.14); color:#ffb03a; border:1px solid rgba(255,176,58,.5)}
+  .app .role{color:var(--muted); margin:10px 0 0; font-size:.97rem}
+  .app ul{list-style:none; margin:18px 0 0; padding:0; display:grid; gap:10px; font-size:.93rem; color:var(--muted)}
+  .app ul li{display:flex; gap:10px; align-items:flex-start}
+  .app ul svg{flex:none; margin-top:3px; color:#2fe8a8}
+  .app.pro ul svg{color:#ffb03a}
+  .app .cta{margin-top:auto; padding-top:24px}
+  .app-btn{display:flex; align-items:center; justify-content:center; gap:10px; min-height:54px;
+    padding:14px 20px; border-radius:16px; text-decoration:none; font-weight:800; font-size:1rem;
+    transition:transform .18s ease, background .18s ease}
+  .app-btn:hover{transform:translateY(-2px)}
+  .app-btn.primary{background:var(--grad); color:#fff; box-shadow:0 12px 30px rgba(255,46,136,.35)}
+  .app-btn.ghost{background:rgba(255,255,255,.07); border:1px solid var(--line2); color:var(--ink)}
+  .app-btn.ghost:hover{background:rgba(255,255,255,.12)}
+  .app-btn.soon{background:rgba(255,176,58,.1); border:1px dashed rgba(255,176,58,.55); color:#ffcf87; cursor:default}
+  .app-btn.soon:hover{transform:none}
+  .app .fine{margin:12px 2px 0; font-size:.84rem; color:var(--faint); text-align:center}
+  .device-note{display:none; margin:14px 0 0; padding:12px 14px; border-radius:14px; font-size:.88rem;
+    background:rgba(255,176,58,.09); border:1px solid rgba(255,176,58,.35); color:#ffd9a0}
+  .device-note.show{display:block}
+
+  /* universe strip */
+  .universe{margin-top:20px; padding:30px; border-radius:var(--radius); border:1px solid var(--line);
+    background:linear-gradient(120deg,rgba(255,122,24,.1),rgba(255,46,136,.1) 50%,rgba(139,61,255,.14));
+    display:grid; grid-template-columns:auto 1fr auto; gap:26px; align-items:center}
+  .universe h3{margin:0 0 6px; font-size:1.3rem; letter-spacing:-.01em}
+  .universe p{margin:0; color:var(--muted); max-width:36rem}
+  .universe .glyphs{display:flex; gap:10px}
+  .universe .glyphs span{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+    background:rgba(10,7,20,.55); border:1px solid var(--line2); color:#fff}
+  .universe .glyphs span:last-child{color:#ffb03a; border-color:rgba(255,176,58,.5)}
+  @media (max-width:760px){.universe{grid-template-columns:1fr; padding:24px}}
+
+  /* faq */
+  .faq{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:760px){.faq{grid-template-columns:1fr}}
+  .qa{padding:22px 24px; border-radius:20px; background:var(--glass); border:1px solid var(--line)}
+  .qa h3{margin:0 0 8px; font-size:1.02rem}
+  .qa p{margin:0; color:var(--muted); font-size:.94rem}
+  .qa a{color:#ff7ab0; font-weight:600}
+
+  footer{margin-top:64px; padding:34px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:16px 30px; align-items:center; justify-content:space-between}
+  footer .built{font-weight:700}
+  footer .built span{color:var(--muted); font-weight:400}
+  footer nav{display:flex; gap:8px; flex-wrap:wrap}
+  footer nav a{display:inline-flex; align-items:center; min-height:40px; padding:8px 16px; border-radius:999px;
+    border:1px solid var(--line); background:var(--glass); text-decoration:none; font-size:.9rem; font-weight:600;
+    transition:background .15s ease, border-color .15s ease}
+  footer nav a:hover{background:var(--glass2); border-color:var(--line2)}
+
+  /* ---------- live stats ---------- */
+  .stats{display:grid; grid-template-columns:1.25fr 1fr 1fr; gap:18px}
+  @media (max-width:920px){.stats{grid-template-columns:1fr}}
+  .stat{padding:26px; border-radius:var(--radius); background:var(--glass); border:1px solid var(--line);
+    backdrop-filter:blur(12px) saturate(1.35); -webkit-backdrop-filter:blur(12px) saturate(1.35);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12); display:flex; flex-direction:column}
+  .stat-head{display:flex; align-items:center; gap:10px; flex-wrap:wrap}
+  .stat-head h3{margin:0; font-size:.95rem; font-weight:700; letter-spacing:.02em; color:var(--muted)}
+  .live-dot{position:relative; flex:none; width:10px; height:10px; border-radius:50%; background:#2fe8a8}
+  .live-dot::after{content:""; position:absolute; inset:-5px; border-radius:50%;
+    border:2px solid rgba(47,232,168,.65); animation:pulse 1.8s ease-out infinite}
+  .live-dot.soon{background:#ffb03a}
+  .live-dot.soon::after{border-color:rgba(255,176,58,.55)}
+  @keyframes pulse{0%{transform:scale(.55); opacity:1}100%{transform:scale(1.25); opacity:0}}
+  .stat-badge{margin-left:auto; padding:3px 11px; border-radius:999px; font-size:.7rem;
+    font-weight:800; letter-spacing:.06em}
+  .stat-badge.live{background:rgba(0,229,153,.16); color:#2fe8a8; border:1px solid rgba(0,229,153,.45)}
+  .stat-badge.soon{background:rgba(255,176,58,.14); color:#ffb03a; border:1px solid rgba(255,176,58,.5)}
+  .stat-number{margin:16px 0 4px; font-size:clamp(2.5rem,5vw,3.4rem); line-height:1; font-weight:800;
+    letter-spacing:-.03em; font-variant-numeric:tabular-nums;
+    background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .stat-number.soon-text{font-size:clamp(1.7rem,3.4vw,2.1rem); line-height:1.15; letter-spacing:-.02em;
+    background:none; -webkit-background-clip:initial; background-clip:initial; color:var(--ink)}
+  .stat-sub{margin:0; color:var(--muted); font-size:.93rem}
+  .stat-breakdown{margin-top:20px; padding-top:16px; border-top:1px solid var(--line);
+    display:grid; gap:10px}
+  .stat-row{display:flex; align-items:baseline; justify-content:space-between; gap:16px; font-size:.95rem}
+  .stat-row span{color:var(--muted)}
+  .stat-row b{font-size:1.12rem; font-variant-numeric:tabular-nums}
+  .stat-status{margin:auto 0 0; padding-top:18px; font-size:.84rem; color:var(--faint)}
+  .stat-status a{color:#ff7ab0; font-weight:600}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .island,.pro-chip{animation:none}
+    .big-btn,.app-btn{transition:none}
+    .live-dot::after{animation:none; opacity:0}
+  }
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<nav class="wrap topnav" aria-label="Page">
+  <a class="brand" href="#top">
+    <img src="https://raw.githubusercontent.com/hemansubedi10/HeMan-_Vibes-Release/main/assets/favicon.png" width="512" height="512" alt="HeMan Vibes logo — white sound bars and an arrow on an orange, pink and purple gradient" decoding="async">
+    Heman Universe <span>3 apps, one home</span>
+  </a>
+  <div class="links">
+    <a href="#stats">Live stats</a>
+    <a href="#apps">Apps</a>
+    <a href="#screenshots">Screenshots</a>
+    <a href="#faq">Quick answers</a>
+  </div>
+</nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <span class="pill"><span class="dot"></span>Heman Universe · 3 apps, one home</span>
+    <h1>Three apps.<br>One <span class="grad">universe.</span><br>One tap to download.</h1>
+    <p class="lede"><strong>HeMan Vibes</strong> is free music for Android, Windows, Mac and Linux. <strong>Aura Rust</strong> is a free desktop layer for Windows. <strong>Aura Rust Pro</strong> is the premium edition, coming soon.</p>
+
+    <div class="detector">
+      <div class="detected" aria-live="polite">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff2e88" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+        <span id="detected-text">Finding the right download for your device…</span>
+      </div>
+
+      <a class="big-btn" id="primary-btn" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20.5h16"/></svg>
+        <span id="primary-label">Download HeMan Vibes</span>
+      </a>
+      <p class="btn-sub" id="primary-sub">Free · Latest release from GitHub</p>
+
+      <div class="free-note">
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2fe8a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>HeMan Vibes — free</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2fe8a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Aura Rust — free</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffb03a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 4.5 3L12 5l4.5 6L21 8l-1.6 10H4.6L3 8Z"/></svg>Aura Rust Pro — coming soon</span>
+      </div>
+
+      <details class="other" id="other-devices">
+        <summary>Other devices &amp; all formats
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9.5 6 6 6-6"/></svg>
+        </summary>
+        <div class="format-list">
+          <a class="format" data-device="android" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-arm64-v8a.apk">
+            <span class="os">Android</span>
+            <span class="what"><b>HeMan Vibes</b> · for most modern phones</span>
+            <span class="rec">FOR YOU</span><span class="file">APK · ARM64</span>
+          </a>
+          <a class="format" data-device="android" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-universal.apk">
+            <span class="os">Android</span>
+            <span class="what"><b>HeMan Vibes</b> · universal, if the one above won't install</span>
+            <span class="file">APK · UNIVERSAL</span>
+          </a>
+          <a class="format" data-device="windows" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-Setup.msi">
+            <span class="os">Windows</span>
+            <span class="what"><b>HeMan Vibes</b> · installer</span>
+            <span class="rec">FOR YOU</span><span class="file">MSI</span>
+          </a>
+          <a class="format" data-device="windows" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-Windows-Portable.zip">
+            <span class="os">Windows</span>
+            <span class="what"><b>HeMan Vibes</b> · portable, no install needed</span>
+            <span class="file">ZIP</span>
+          </a>
+          <a class="format" data-device="mac" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.dmg">
+            <span class="os">Mac</span>
+            <span class="what"><b>HeMan Vibes</b> · macOS disk image</span>
+            <span class="rec">FOR YOU</span><span class="file">DMG</span>
+          </a>
+          <a class="format" data-device="linux" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes-x86_64.AppImage">
+            <span class="os">Linux</span>
+            <span class="what"><b>HeMan Vibes</b> · works on most distributions</span>
+            <span class="rec">FOR YOU</span><span class="file">APPIMAGE</span>
+          </a>
+          <a class="format" data-device="linux" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/HeMan-Vibes.deb">
+            <span class="os">Linux</span>
+            <span class="what"><b>HeMan Vibes</b> · for Ubuntu &amp; Debian</span>
+            <span class="file">DEB</span>
+          </a>
+          <a class="format" data-device="windows" href="https://github.com/hemansubedi10/Aura-Releases/releases/latest">
+            <span class="os">Windows</span>
+            <span class="what"><b>Aura Rust</b> · free desktop layer, Windows 10/11</span>
+            <span class="file">LATEST RELEASE</span>
+          </a>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <div class="stage">
+    <figure class="hero-shot">
+      <img src="https://raw.githubusercontent.com/hemansubedi10/HeMan-_Vibes-Release/main/docs/assets/1_hero_banner_16x9.png" width="1600" height="900" fetchpriority="high" decoding="async"
+           alt="HeMan Vibes on desktop and Android phones, showing the now-playing screen with synced lyrics, mixes and library">
+      <figcaption><b>HeMan Vibes, for real</b> — desktop and Android, with synced lyrics, offline downloads and library sync.</figcaption>
+    </figure>
+    <div class="stage-cards">
+      <div class="island">
+        <div class="row">
+          <span class="thumb"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+          <div><div class="t">Aura Rust · Dynamic Island</div><div class="s">Your desktop, alive</div></div>
+        </div>
+        <div class="lyric">One universe — <span>music, desktop, premium</span></div>
+      </div>
+      <div class="pro-chip">
+        <svg class="crown" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 4.5 3L12 5l4.5 6L21 8l-1.6 10H4.6L3 8Z"/></svg>
+        <div><div class="t">Aura Rust Pro</div><div class="s">Premium · coming soon</div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="stats" aria-labelledby="stats-title">
+    <h2 id="stats-title">The universe, in numbers</h2>
+    <p class="section-lede">Downloads below are counted live from GitHub every time this page opens — real numbers, never made up. Live and active user counts start when the apps connect to Remote Control.</p>
+
+    <div class="stats">
+      <article class="stat">
+        <div class="stat-head">
+          <span class="live-dot" aria-hidden="true"></span>
+          <h3>Total downloads</h3>
+          <span class="stat-badge live">LIVE FROM GITHUB</span>
+        </div>
+        <p class="stat-number" id="stat-total" aria-label="Total downloads">—</p>
+        <p class="stat-sub">Every download of every release, across both free apps.</p>
+        <div class="stat-breakdown">
+          <div class="stat-row"><span>HeMan Vibes downloads</span><b id="stat-vibes">—</b></div>
+          <div class="stat-row"><span>Aura Rust downloads</span><b id="stat-aura">—</b></div>
+        </div>
+        <p class="stat-status" id="stat-status" aria-live="polite">Counting downloads from GitHub…</p>
+      </article>
+
+      <article class="stat">
+        <div class="stat-head">
+          <span class="live-dot soon" aria-hidden="true"></span>
+          <h3>Live users</h3>
+          <span class="stat-badge soon">NOT LIVE YET</span>
+        </div>
+        <p class="stat-number soon-text">Coming with Remote Control</p>
+        <p class="stat-sub">People using the apps right now, in this moment. Tracking starts when the apps connect — no number is shown until it's real.</p>
+        <p class="stat-status">Waiting for the apps to connect.</p>
+      </article>
+
+      <article class="stat">
+        <div class="stat-head">
+          <span class="live-dot soon" aria-hidden="true"></span>
+          <h3>Active users</h3>
+          <span class="stat-badge soon">NOT LIVE YET</span>
+        </div>
+        <p class="stat-number soon-text">Coming with Remote Control</p>
+        <p class="stat-sub">People who opened the apps recently — daily and monthly. Tracking starts when the apps connect — no number is shown until it's real.</p>
+        <p class="stat-status">Waiting for the apps to connect.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="apps" aria-labelledby="apps-title">
+    <h2 id="apps-title">Choose your app</h2>
+    <p class="section-lede">Two free apps you can download right now, and one premium edition on the way. Same universe, same design language, built by one developer.</p>
+
+    <div class="apps">
+      <article class="app vibes">
+        <div class="icon"><img src="https://raw.githubusercontent.com/hemansubedi10/HeMan-_Vibes-Release/main/assets/favicon.png" width="512" height="512" loading="lazy" decoding="async" alt="HeMan Vibes logo — white sound bars and an arrow on an orange, pink and purple gradient"></div>
+        <h3>HeMan Vibes<span class="badge free">FREE</span></h3>
+        <p class="role">The heart of the universe — a music app for your phone and your computer.</p>
+        <figure class="app-shot">
+          <img src="https://raw.githubusercontent.com/hemansubedi10/HeMan-_Vibes-Release/main/docs/assets/4_desktop_showcase.png" width="1600" height="937" loading="lazy" decoding="async"
+               alt="HeMan Vibes for desktop, showing a song playing with album art, playback controls and synced romanised lyrics">
+        </figure>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Android, Windows, Mac &amp; Linux</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Animated, romanised lyrics</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Downloads &amp; favourites</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Easy install — just download the file</li>
+        </ul>
+        <div class="cta">
+          <a class="app-btn primary" id="vibes-btn" href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20.5h16"/></svg>
+            <span id="vibes-label">Download free</span>
+          </a>
+          <p class="fine" id="vibes-fine">Latest release · all formats under “Other devices” above</p>
+        </div>
+      </article>
+
+      <article class="app aura">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="5"/><circle cx="8" cy="12" r="1.6" fill="currentColor" stroke="none"/><path d="M13 10.2h5M13 13.8h3.4"/></svg></div>
+        <h3>Aura Rust<span class="badge free">FREE</span></h3>
+        <p class="role">The world of the universe — a Dynamic Island, dock and widgets layer that makes Windows feel alive.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Dynamic Island for your desktop</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Dock, menu bar &amp; widgets</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Built in Rust, light on your PC</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Windows 10 &amp; 11 only</li>
+        </ul>
+        <div class="cta">
+          <a class="app-btn ghost" href="https://github.com/hemansubedi10/Aura-Releases/releases/latest">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20.5h16"/></svg>
+            Download for Windows
+          </a>
+          <p class="fine">Free · latest release on GitHub</p>
+          <p class="device-note" id="aura-note">You're not on Windows right now — Aura Rust needs a Windows 10/11 PC. Open this page there, or grab HeMan Vibes for this device instead.</p>
+        </div>
+      </article>
+
+      <article class="app pro">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 4.5 3L12 5l4.5 6L21 8l-1.6 10H4.6L3 8Z"/></svg></div>
+        <h3>Aura Rust Pro<span class="badge paid">PAID</span></h3>
+        <p class="role">The power of the universe — the premium edition of Aura, for people who want the full experience.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>The premium chapter of Aura</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Windows first</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Price announced at launch</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>Free Aura Rust stays free</li>
+        </ul>
+        <div class="cta">
+          <span class="app-btn soon" aria-disabled="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            Coming soon
+          </span>
+          <p class="fine">Want it first? <a href="https://github.com/hemansubedi10" style="color:#ffcf87;font-weight:700">Follow Heman on GitHub</a> — launch news lands there.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="universe">
+      <div class="glyphs" aria-hidden="true">
+        <span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+        <span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><rect x="2.5" y="7" width="19" height="10" rx="5"/><circle cx="8" cy="12" r="1.6" fill="currentColor" stroke="none"/><path d="M13 10.2h5M13 13.8h3.4"/></svg></span>
+        <span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 4.5 3L12 5l4.5 6L21 8l-1.6 10H4.6L3 8Z"/></svg></span>
+      </div>
+      <div>
+        <h3>Free brings the crowd. Pro brings the power.</h3>
+        <p>HeMan Vibes and Aura Rust are free forever — that's how the universe grows. Aura Rust Pro is where the premium experience lives, and it supports the free apps too.</p>
+      </div>
+      <a class="app-btn primary" style="padding-inline:26px" href="#other-devices" id="universe-btn">Get the free apps</a>
+    </div>
+  </section>
+
+  <section id="screenshots" aria-labelledby="screenshots-title">
+    <h2 id="screenshots-title">Inside HeMan Vibes</h2>
+    <p class="section-lede">Real screens from the app — pick up where you left off, sing along with synced lyrics, and make it yours.</p>
+    <figure class="gallery-shot">
+      <img src="https://raw.githubusercontent.com/hemansubedi10/HeMan-_Vibes-Release/main/docs/assets/2_feature_showcase.png" width="1600" height="986" loading="lazy" decoding="async"
+           alt="Five HeMan Vibes phone screens: listen again and forgotten favorites, synced romanised lyrics, mixes made for you, your library with downloads, and themes and settings">
+      <figcaption>
+        <span><b>Everything you need to vibe</b> — lyrics, mixes, downloads and deep customization in one player.</span>
+        <span>Free on Android, Windows, Mac &amp; Linux</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Quick answers</h2>
+    <p class="section-lede">The honest version, no fine print.</p>
+    <div class="faq">
+      <div class="qa">
+        <h3>Is HeMan Vibes really free?</h3>
+        <p>Yes — free on Android, Windows, Mac and Linux. Download the latest release from GitHub using the button at the top of this page.</p>
+      </div>
+      <div class="qa">
+        <h3>Can I use Aura Rust on Mac or Linux?</h3>
+        <p>Not yet — Aura Rust is Windows 10/11 only. Mac and Linux already have their own dock and desktop design, so Aura is Windows-first. HeMan Vibes covers your Mac and Linux machines today.</p>
+      </div>
+      <div class="qa">
+        <h3>How do I install it?</h3>
+        <p>Easy — just download the file for your device and open it. Android gets an APK, Windows an installer, Mac a DMG and Linux an AppImage. No account, no extra steps.</p>
+      </div>
+      <div class="qa">
+        <h3>How much will Aura Rust Pro cost?</h3>
+        <p>Pro is still in the works, so there's no price to announce yet. It will be a paid premium edition — and the free Aura Rust stays free either way.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="built">Built by Heman Subedi <span>· Kathmandu, Nepal</span></div>
+  <nav aria-label="Heman's links">
+    <a href="https://github.com/hemansubedi10">GitHub · hemansubedi10</a>
+    <a href="https://muse.ai/s/heman-subedi-portfolio-xhl79xq7xy5cxl7/Rkr6x0MkE_2lcoxRbT54yHTfo70Nagn9pmCmZPAgabY">Portfolio</a>
+    <a href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest">HeMan Vibes releases</a>
+    <a href="https://github.com/hemansubedi10/Aura-Releases/releases/latest">Aura releases</a>
+  </nav>
+</footer>
+
+<script>
+/*__DETECT_START__*/
+var VIBES_BASE = "https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest/download/";
+var DEVICES = {
+  android: { key:"android", label:"Android", button:"Download HeMan Vibes for Android",
+             href:VIBES_BASE + "HeMan-Vibes-arm64-v8a.apk",
+             sub:"Free · APK for most modern phones · universal APK under Other devices" },
+  windows: { key:"windows", label:"Windows", button:"Download HeMan Vibes for Windows",
+             href:VIBES_BASE + "HeMan-Vibes-Setup.msi",
+             sub:"Free · MSI installer · portable ZIP under Other devices" },
+  mac:     { key:"mac", label:"Mac", button:"Download HeMan Vibes for Mac",
+             href:VIBES_BASE + "HeMan-Vibes.dmg",
+             sub:"Free · macOS disk image (DMG)" },
+  linux:   { key:"linux", label:"Linux", button:"Download HeMan Vibes for Linux",
+             href:VIBES_BASE + "HeMan-Vibes-x86_64.AppImage",
+             sub:"Free · AppImage for most distributions · DEB under Other devices" },
+  ios:     { key:"ios", label:"iPhone / iPad", button:"See downloads for other devices",
+             href:null,
+             sub:"HeMan Vibes is for Android, Windows, Mac and Linux. Open this page on one of those devices to download." },
+  unknown: { key:"unknown", label:"your device", button:"See downloads for every device",
+             href:"#other-devices",
+             sub:"Free · Android, Windows, Mac and Linux" }
+};
+function detectDevice(ua, platform, maxTouchPoints) {
+  ua = ua || ""; platform = platform || "";
+  var touch = maxTouchPoints || 0;
+  if (/iPhone|iPad|iPod/i.test(ua)) return DEVICES.ios;
+  /* iPadOS reports itself as a Mac; touch points give it away */
+  if (/Mac/i.test(platform) && touch > 1 && /Safari/i.test(ua)) return DEVICES.ios;
+  if (/Android/i.test(ua)) return DEVICES.android;
+  if (/Windows|Win32|Win64/i.test(ua) || /Win/i.test(platform)) return DEVICES.windows;
+  if (/Macintosh|Mac OS X/i.test(ua) || /Mac/i.test(platform)) return DEVICES.mac;
+  if (/CrOS/i.test(ua)) return DEVICES.unknown;
+  if (/Linux|X11/i.test(ua) || /Linux/i.test(platform)) return DEVICES.linux;
+  return DEVICES.unknown;
+}
+/*__DETECT_END__*/
+
+(function () {
+  var device = detectDevice(navigator.userAgent, navigator.platform, navigator.maxTouchPoints);
+  var btn = document.getElementById("primary-btn");
+  var label = document.getElementById("primary-label");
+  var sub = document.getElementById("primary-sub");
+  var detected = document.getElementById("detected-text");
+  var other = document.getElementById("other-devices");
+  var vibesBtn = document.getElementById("vibes-btn");
+  var vibesLabel = document.getElementById("vibes-label");
+  var vibesFine = document.getElementById("vibes-fine");
+
+  if (device.key === "unknown") {
+    detected.innerHTML = "Pick your device below — <b>every format is one tap away</b>.";
+  } else if (device.key === "ios") {
+    detected.innerHTML = "You're on <b>" + device.label + "</b>.";
+  } else {
+    detected.innerHTML = "You're on <b>" + device.label + "</b> — here's your download:";
+  }
+  label.textContent = device.button;
+  sub.textContent = device.sub;
+
+  if (device.href) {
+    btn.setAttribute("href", device.href);
+  } else {
+    /* Unsupported device: no fake download — the button opens the list */
+    btn.removeAttribute("href");
+    btn.classList.add("is-disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("role", "button");
+    btn.setAttribute("tabindex", "0");
+    var openOther = function () {
+      other.open = true;
+      other.scrollIntoView({ behavior: "smooth", block: "center" });
+    };
+    btn.addEventListener("click", openOther);
+    btn.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openOther(); }
+    });
+  }
+  if (device.key === "unknown") {
+    btn.addEventListener("click", function () { other.open = true; });
+  }
+
+  /* mark the visitor's rows in the full format list */
+  var rows = document.querySelectorAll(".format[data-device]");
+  for (var i = 0; i < rows.length; i++) {
+    if (rows[i].getAttribute("data-device") === device.key) {
+      rows[i].classList.add("recommended");
+    }
+  }
+
+  /* keep the HeMan Vibes card button in sync with the hero */
+  if (device.href && device.key !== "unknown") {
+    vibesBtn.setAttribute("href", device.href);
+    vibesLabel.textContent = "Download free for " + device.label;
+    vibesFine.textContent = "Latest release · other formats under “Other devices” above";
+  } else if (device.key === "ios") {
+    vibesBtn.removeAttribute("href");
+    vibesBtn.classList.remove("primary");
+    vibesBtn.classList.add("soon");
+    vibesBtn.setAttribute("aria-disabled", "true");
+    vibesLabel.textContent = "For Android, Windows, Mac & Linux";
+    vibesFine.textContent = "Open this page on one of those devices to download";
+  }
+
+  /* Aura Rust is Windows-only: say so plainly to everyone else */
+  if (device.key !== "windows" && device.key !== "unknown") {
+    document.getElementById("aura-note").classList.add("show");
+  }
+
+  document.getElementById("universe-btn").addEventListener("click", function () {
+    other.open = true;
+  });
+})();
+
+/*__STATS_START__*/
+/* Real download counts from the public GitHub API. A failed or
+   rate-limited request yields null and the page shows "—", never a
+   made-up number and never 0 pretending to be real. */
+function sumDownloadCount(releases) {
+  if (!Array.isArray(releases)) return null;
+  var total = 0;
+  for (var i = 0; i < releases.length; i++) {
+    var assets = releases[i] && releases[i].assets;
+    if (!Array.isArray(assets)) continue;
+    for (var j = 0; j < assets.length; j++) {
+      var n = assets[j] && assets[j].download_count;
+      if (typeof n === "number" && isFinite(n) && n > 0) total += n;
+    }
+  }
+  return total;
+}
+function formatCount(n) {
+  return n.toLocaleString("en-US");
+}
+/*__STATS_END__*/
+
+(function () {
+  var REPOS = {
+    vibes: "https://api.github.com/repos/hemansubedi10/HeMan-_Vibes-Release/releases?per_page=100",
+    aura: "https://api.github.com/repos/hemansubedi10/Aura-Releases/releases?per_page=100"
+  };
+  var CACHE_KEY = "heman-universe-download-stats-v1";
+  var CACHE_MS = 10 * 60 * 1000;
+  var els = {
+    total: document.getElementById("stat-total"),
+    vibes: document.getElementById("stat-vibes"),
+    aura: document.getElementById("stat-aura"),
+    status: document.getElementById("stat-status")
+  };
+  if (!els.total || !els.status) return;
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function countUp(el, target) {
+    if (reduced || target === 0) { el.textContent = formatCount(target); return; }
+    var start = null, duration = 1200;
+    function frame(now) {
+      if (start === null) start = now;
+      var p = Math.min((now - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = formatCount(Math.round(target * eased));
+      if (p < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function render(stats, fromCache) {
+    var both = typeof stats.vibes === "number" && typeof stats.aura === "number";
+    if (typeof stats.vibes === "number") countUp(els.vibes, stats.vibes);
+    if (typeof stats.aura === "number") countUp(els.aura, stats.aura);
+    if (both) {
+      var total = stats.vibes + stats.aura;
+      countUp(els.total, total);
+      els.total.setAttribute("aria-label", "Total downloads: " + formatCount(total));
+      els.status.textContent = fromCache
+        ? "Updated live from GitHub · counted moments ago"
+        : "Updated live from GitHub · just now";
+    } else if (typeof stats.vibes === "number" || typeof stats.aura === "number") {
+      /* One repo answered, the other didn't: show only what's real. */
+      els.status.textContent =
+        "GitHub answered for one app only just now, so the total is hidden rather than guessed. Refresh in a bit for the full count.";
+    } else {
+      els.status.innerHTML =
+        "Couldn't reach GitHub just now (it limits how often counts can be checked), so no number is shown rather than a guessed one. " +
+        'See the releases on <a href="https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases">GitHub</a>, or refresh in a few minutes.';
+    }
+  }
+
+  function readCache() {
+    try {
+      var raw = sessionStorage.getItem(CACHE_KEY);
+      if (!raw) return null;
+      var cached = JSON.parse(raw);
+      if (cached && typeof cached.ts === "number" &&
+          Date.now() - cached.ts < CACHE_MS &&
+          typeof cached.vibes === "number" && typeof cached.aura === "number") {
+        return cached;
+      }
+    } catch (e) { /* storage unavailable: just fetch */ }
+    return null;
+  }
+
+  function fetchRepo(url) {
+    return fetch(url, { headers: { "Accept": "application/vnd.github+json" } })
+      .then(function (res) {
+        if (!res.ok) throw new Error("GitHub API " + res.status);
+        return res.json();
+      })
+      .then(sumDownloadCount)
+      .catch(function () { return null; });
+  }
+
+  var cached = readCache();
+  if (cached) { render(cached, true); return; }
+
+  Promise.all([fetchRepo(REPOS.vibes), fetchRepo(REPOS.aura)]).then(function (counts) {
+    var stats = { vibes: counts[0], aura: counts[1] };
+    if (typeof stats.vibes === "number" && typeof stats.aura === "number") {
+      try {
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify({
+          ts: Date.now(), vibes: stats.vibes, aura: stats.aura
+        }));
+      } catch (e) { /* cache is optional */ }
+    }
+    render(stats, false);
+  });
+})();
+</script>
+</body>
+</html>
