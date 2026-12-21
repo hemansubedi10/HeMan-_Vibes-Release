@@ -4,9 +4,9 @@
     "updateUrl":  "https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest",
     "announcement":  {
                          "enabled":  true,
-                         "id":  "release-2.8.1",
-                         "title":  "HeMan Vibes v2.8.1 is here",
-                         "message":  "HeMan Vibes v2.8.1 is available for Android, Windows, macOS, and Linux. Update now from the download page.",
+                         "id":  "test-hi-20261222-0129",
+                         "title":  "Hi",
+                         "message":  "Hi",
                          "showLoginPrompt":  false
                      }
 }
