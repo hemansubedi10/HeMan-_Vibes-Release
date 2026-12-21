@@ -1,12 +1,12 @@
 {
-  "latestVersion": "2.7.0",
-  "forceUpdate": false,
-  "updateUrl": "https://hemansubedi10.github.io/HeMan-_Vibes-Release/download.html",
-  "announcement": {
-    "enabled": true,
-    "id": "windows-installer-2.7.0",
-    "title": "HeMan Vibes Windows installer fixed",
-    "message": "New proper Windows installer: installs like a real app, appears in Start Menu and Windows Search, no more OpenJDK name. Download the new Setup from the download page.",
-    "showLoginPrompt": false
-  }
+    "latestVersion":  "2.8.1",
+    "forceUpdate":  true,
+    "updateUrl":  "https://hemansubedi10.github.io/HeMan-_Vibes-Release/download.html",
+    "announcement":  {
+                         "enabled":  true,
+                         "id":  "release-2.8.1",
+                         "title":  "HeMan Vibes v2.8.1 is here",
+                         "message":  "HeMan Vibes v2.8.1 is available for Android, Windows, macOS, and Linux. Update now from the download page.",
+                         "showLoginPrompt":  false
+                     }
 }
