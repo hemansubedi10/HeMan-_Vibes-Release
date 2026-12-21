@@ -1,7 +1,7 @@
 {
     "latestVersion":  "2.8.1",
     "forceUpdate":  true,
-    "updateUrl":  "https://hemansubedi10.github.io/HeMan-_Vibes-Release/download.html",
+    "updateUrl":  "https://github.com/hemansubedi10/HeMan-_Vibes-Release/releases/latest",
     "announcement":  {
                          "enabled":  true,
                          "id":  "release-2.8.1",
